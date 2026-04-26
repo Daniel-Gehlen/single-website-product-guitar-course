@@ -32,8 +32,8 @@ Este projeto é uma landing page premium desenvolvida para o curso "O Caminho Pa
 ## 💰 Detalhes do Produto
 
 - **Valor**: R$ 297,00 (ou 12x de R$ 30,72)
-- **Garantia**: 7 dias (Hotmart)
-- **Acesso**: Vitalício
+- **Garantia**: 30 dias (Hotmart)
+- **Acesso**: Vitalício enquanto houver internet e hotmart.
 
 ---
 *Desenvolvido com foco em estética premium e performance.*
