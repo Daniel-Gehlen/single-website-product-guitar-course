@@ -1,0 +1,12 @@
+.footer {
+  background: var(--secondary);
+  color: #94a3b8;
+  padding: 30px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.footer-copy {
+  margin-top: 10px;
+  opacity: 0.6;
+}
