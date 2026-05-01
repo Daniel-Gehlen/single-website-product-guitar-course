@@ -14,13 +14,28 @@ document.addEventListener('DOMContentLoaded', async () => {
   const closePopup = document.getElementById('close-popup');
   const confetti = await loadConfetti();
 
+  // Randomize primary colors
+  const setRandomPrimaryColor = () => {
+    const hue = Math.floor(Math.random() * 360);
+    // Use HSL for vibrant, consistent saturation and lightness
+    const primary = `hsl(${hue}, 80%, 50%)`;
+    const primaryDark = `hsl(${hue}, 80%, 40%)`;
+    
+    document.documentElement.style.setProperty('--primary', primary);
+    document.documentElement.style.setProperty('--primary-dark', primaryDark);
+    
+    return primary;
+  };
+
+  const currentPrimary = setRandomPrimaryColor();
+
   const openCheckout = () => {
     // Trigger confetti
     confetti({
       particleCount: 150,
       spread: 70,
       origin: { y: 0.6 },
-      colors: ['#f59e0b', '#fbbf24', '#ffffff']
+      colors: [currentPrimary, '#ffffff']
     });
 
     // Open Popup
